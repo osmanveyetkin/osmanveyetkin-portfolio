@@ -2,11 +2,21 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
-    id: "tsg-stockbase",
-    title: "TSG StockBase — Stok Yönetim Sistemi",
+    id: "snapstock",
+    title: "SnapStock — Stok & Satış Yönetim Platformu",
     description:
-      "Tuncer Shop için geliştirilen kapsamlı stok yönetim ve satış takip sistemi. Gerçek zamanlı envanter yönetimi, satış analizi, ürün kategorizasyonu ve raporlama modülleri. İşletme ihtiyaçlarına özel çözümler.",
-    techStack: ["C#", ".NET", "SQL Server", "Windows Forms", "CRUD", "Raporlama"],
+      "Perakende mağaza için uçtan uca geliştirilen full-stack stok ve satış yönetim platformu. 24 günde 283 commit, ~45.000 satır kod. POS tarzı hızlı satış, çoklu döviz desteği (TRY/USD/EUR/GBP), Redis-first event-driven BI dashboard, gram bazlı fiyatlandırma, otomatik irsaliye ve referans numaratörü. Blazor Server web arayüzü + Flutter mobil uygulama + 65+ REST API endpoint. AWS altyapısı üzerinde (EC2, RDS, ElastiCache, SQS, Lambda, S3, CloudFront) production ortamında çalışıyor.",
+    techStack: [
+      ".NET 10",
+      "Blazor Server",
+      "PostgreSQL",
+      "Redis",
+      "AWS",
+      "Flutter",
+      "Python",
+      "Docker",
+      "CI/CD",
+    ],
     featured: true,
   },
   {
