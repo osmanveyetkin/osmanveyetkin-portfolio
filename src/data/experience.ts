@@ -96,7 +96,6 @@ export const education: Education[] = [
     period: "Eyl 2024 — Haz 2026 (Beklenen)",
     gpa: "3.91 / 4.00",
     highlights: [
-      "Bölüm birincisi",
       "SQL, Python, Java, C#, HTML/CSS alanlarında güçlü yetkinlik",
       "Yapay Zeka ve ASP.NET eğitimi",
     ],

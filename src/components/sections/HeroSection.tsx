@@ -87,7 +87,7 @@ export function HeroSection() {
           >
             <div className="flex flex-wrap items-center gap-8 rounded-lg border border-border bg-card/50 px-6 py-4 backdrop-blur-sm">
               {[
-                { value: "3.91", label: "GPA — Bölüm 1." },
+                { value: "3.91", label: "GPA" },
                 { value: "25+", label: "GitHub Repos" },
                 { value: "4+", label: "Sertifika" },
                 { value: "6+", label: "Yıl Deneyim" },
